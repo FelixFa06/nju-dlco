@@ -60,9 +60,8 @@ DLCO 是 NJU CS 学子进入大学校园接触的第一门计算机系统相关�
 - 书写优秀的实验报告（附：[如何写实验报告](https://dlco.bakaburger.com/lab0/#_2)）
 - 优秀的完成每一次线下验收（附：[如何准备线下验收](https://dlco.bakaburger.com/lab0/#_3)）
 
-btw，由宝藏助教 [Nopthon](https://github.com/Nopthon) 创建的 [DLCO Lqb Helper](https://dlco.bakaburger.com/) 是修读这门课程实验部分的一个宝藏 guideline，上面的两个链接都摘自其中，强烈推荐阅读。
 
-当你完成了以上这些，相信你一定能在 DLCO 这门课程取得一个相当可观的总评。但是，如果在做实验的过程中，你还能够在漫长的连电路、搭组件、调试bug过程中，体会到那么一丝丝的成就感，或许你还可以完成更多有意思的事情。e.g.
+当你完成了以上这些，相信你一定能在 DLCO 这门课程取得一个相当可观的总评。但是，如果在做实验的过程中，你还能够在漫长的连电路、搭组件、调试 bug 过程中，体会到那么一丝丝的成就感，或许你还可以完成更多有意思的事情。e.g.
 
 - 用自己的创新想法完成一道实验报告的思考题电路
 - 用 Logisim 搭建属于自己的流水线 CPU
@@ -73,4 +72,4 @@ btw，由宝藏助教 [Nopthon](https://github.com/Nopthon) 创建的 [DLCO Lqb 
 
 ---
 
-*Last updated: 2026-08-02*
+*Last updated: 2026-12-23*
